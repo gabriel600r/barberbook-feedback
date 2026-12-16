@@ -53,7 +53,7 @@ Gráficos de ingresos, servicios más pedidos, mejores clientes y comparación c
 
 ## 🔒 TUS DATOS EN TU TELÉFONO
 
-Tu agenda se guarda sólo en tu teléfono, sin servidores externos ni registro. Nunca se comparte con nadie.
+Tu agenda se guarda sólo en tu teléfono, sin registro, y nunca se comparte con nadie. Si activás las reservas online, se publican sólo tus servicios y tus horarios libres.
 
 ## GRATIS — CON PUBLICIDAD
 

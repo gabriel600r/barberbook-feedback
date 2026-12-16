@@ -53,7 +53,7 @@ Revenue charts, most requested services, top clients, and comparison with previo
 
 ## 🔒 YOUR DATA ON YOUR PHONE
 
-Your agenda is stored only on your phone, with no external servers and no sign-up. It is never shared with anyone.
+Your agenda is stored only on your phone, with no sign-up, and is never shared with anyone. If you turn on online booking, only your services and your free times are published.
 
 ## FREE — WITH ADS
 

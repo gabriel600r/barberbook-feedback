@@ -53,7 +53,7 @@ Gráficos de receita, serviços mais pedidos, melhores clientes e comparação c
 
 ## 🔒 SEUS DADOS NO SEU TELEFONE
 
-Sua agenda fica só no seu telefone, sem servidores externos e sem cadastro. Nunca é compartilhada com ninguém.
+Sua agenda fica só no seu telefone, sem cadastro, e nunca é compartilhada com ninguém. Se você ativar as reservas online, só os seus serviços e os seus horários livres são publicados.
 
 ## GRATUITO — COM ANÚNCIOS
 

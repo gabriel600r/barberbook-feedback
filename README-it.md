@@ -53,7 +53,7 @@ Grafici di guadagni, servizi più richiesti, migliori clienti e confronto con pe
 
 ## 🔒 I TUOI DATI NEL TUO TELEFONO
 
-La tua agenda resta solo nel telefono, senza server esterni né registrazione. Non viene mai condivisa con nessuno.
+La tua agenda resta solo nel telefono, senza registrazione, e non viene mai condivisa con nessuno. Se attivi le prenotazioni online, vengono pubblicati solo i tuoi servizi e i tuoi orari liberi.
 
 ## 🇮🇹 DISPONIBILE IN ITALIANO
 
