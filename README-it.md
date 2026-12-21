@@ -51,6 +51,14 @@ Ogni cliente ha il suo storico visite, note interne e classificazione (VIP, affi
 
 Grafici di guadagni, servizi più richiesti, migliori clienti e confronto con periodi precedenti. Filtra per settimana, mese, trimestre o anno.
 
+## 💵 CASSA
+
+Quello che è entrato, quello che hai speso e quello che è rimasto, per settimana, mese o anno. Annota le spese (affitto, forniture, bollette), guarda i movimenti e, con PRO, chiudi la cassa del giorno e calcola la provvigione di ogni barbiere.
+
+## 📦 MAGAZZINO
+
+Le tue forniture e i tuoi prodotti, quanti ce ne sono e un avviso sul telefono quando qualcosa sta finendo. Con PRO, ogni servizio scala da solo quello che consuma.
+
 ## 🔒 I TUOI DATI NEL TUO TELEFONO
 
 La tua agenda resta solo nel telefono, senza registrazione, e non viene mai condivisa con nessuno. Se attivi le prenotazioni online, vengono pubblicati solo i tuoi servizi e i tuoi orari liberi.
