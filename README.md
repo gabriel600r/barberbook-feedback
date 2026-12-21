@@ -51,6 +51,14 @@ Cada cliente tiene su historial de visitas, notas internas y clasificación (VIP
 
 Gráficos de ingresos, servicios más pedidos, mejores clientes y comparación con períodos anteriores. Filtrá por semana, mes, trimestre o año.
 
+## 💵 CAJA
+
+Lo que entró, lo que gastaste y lo que te quedó, por semana, mes o año. Anotá tus gastos (alquiler, insumos, servicios), mirá los movimientos y, con PRO, cerrá la caja del día y calculá la comisión de cada barbero.
+
+## 📦 STOCK
+
+Tus insumos y productos, cuánto hay de cada uno y un aviso en el teléfono cuando algo se está acabando. Con PRO, cada servicio descuenta solo lo que gasta.
+
 ## 🔒 TUS DATOS EN TU TELÉFONO
 
 Tu agenda se guarda sólo en tu teléfono, sin registro, y nunca se comparte con nadie. Si activás las reservas online, se publican sólo tus servicios y tus horarios libres.
