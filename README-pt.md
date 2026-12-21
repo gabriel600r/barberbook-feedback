@@ -51,6 +51,14 @@ Cada cliente tem seu histórico de visitas, notas internas e classificação (VI
 
 Gráficos de receita, serviços mais pedidos, melhores clientes e comparação com períodos anteriores. Filtre por semana, mês, trimestre ou ano.
 
+## 💵 CAIXA
+
+O que entrou, o que você gastou e o que sobrou, por semana, mês ou ano. Anote as despesas (aluguel, insumos, contas), veja as movimentações e, com o PRO, feche o caixa do dia e calcule a comissão de cada barbeiro.
+
+## 📦 ESTOQUE
+
+Seus insumos e produtos, quanto tem de cada um e um aviso no celular quando algo estiver acabando. Com o PRO, cada serviço desconta sozinho o que gasta.
+
 ## 🔒 SEUS DADOS NO SEU TELEFONE
 
 Sua agenda fica só no seu telefone, sem cadastro, e nunca é compartilhada com ninguém. Se você ativar as reservas online, só os seus serviços e os seus horários livres são publicados.
