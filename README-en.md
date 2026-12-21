@@ -51,6 +51,14 @@ Each client has their visit history, internal notes, and rating (VIP, reliable, 
 
 Revenue charts, most requested services, top clients, and comparison with previous periods. Filter by week, month, quarter, or year.
 
+## 💵 CASH
+
+What came in, what you spent and what was left, by week, month or year. Note your expenses (rent, supplies, bills), see every movement and, with PRO, close the day's cash and work out each barber's commission.
+
+## 📦 STOCK
+
+Your supplies and products, how many of each, and a notice on your phone when something is running out. With PRO, each service takes what it uses by itself.
+
 ## 🔒 YOUR DATA ON YOUR PHONE
 
 Your agenda is stored only on your phone, with no sign-up, and is never shared with anyone. If you turn on online booking, only your services and your free times are published.
