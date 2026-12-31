@@ -1,6 +1,6 @@
 # Privacy Policy — BarberBook
 
-**Last updated:** December 16, 2026
+**Last updated:** December 31, 2026
 
 **Developer:** Gabriel Egea — EgeaINC
 
@@ -25,20 +25,23 @@ If you turn on More › Online bookings, BarberBook publishes a page on egeainc.
 
 **What your phone publishes on the server:**
 - your business name and, if you entered them, your WhatsApp number, your country and your logo;
-- the services you choose to offer (name, length and, if you want, the price) and the names of the professionals;
+- the services you choose to offer (name, length, the group you put them in and, if you want, the price) and the names of the professionals;
 - the free times of the coming days. **Your appointments and your clients' data are not published**;
+- if you ask for payment when booking, how much each service asks for and how you get paid: what you wrote (your account alias and whose name it is in, for example) and the code of your payment QR, with the name and the key it carries. The first is seen on your page; the second, only after booking. The screenshot the app reads the QR from does not leave your phone. The money goes straight to you: it does not go through the app or the server;
 - if you choose «Only my clients», a coded copy of each personal link, never the link or the name;
 - the sound chosen for the notice and an identifier of your phone for notifications, so it can be told of each booking.
 
 **What a client sends when booking:** their name and WhatsApp number, the service, the professional, the day and the time. The server keeps it until your phone receives it, and deletes it then; if your phone does not receive it, it is deleted two days after the day of the appointment. To stop abuse, the page checks that the booking is not made by a bot, and a piece of data about the connection is kept for a short time, to limit repeated requests.
 
-**The notice to your phone** goes through a notification service, and carries what you see in it: the name, the service, the day and time, the professional and the WhatsApp number of whoever booked. That way you hear of it even with the app closed.
+**The notice to your phone** goes through a notification service, and carries what you see in it: the name, the service, the day and time, the professional, the WhatsApp number of whoever booked and, if you ask for payment when booking, how much they had to pay. That way you hear of it even with the app closed.
 
-**Each booking's code** lets whoever booked see or cancel it from their link. The server keeps only a coded copy of the code, with the service, the professional, the day, the time and whether it is confirmed or cancelled (no name or WhatsApp number) and, if whoever cancels writes one, the reason, which also comes in the notice; all of it until two days after the appointment. If you move or cancel that appointment in the app, the server is updated or deletes it.
+**Each booking's code** lets whoever booked see or cancel it from their link. The server keeps only a coded copy of the code, with the service, the professional, the day, the time, how much had to be paid and whether it is confirmed or cancelled (no name or WhatsApp number) and, if whoever cancels writes one, the reason, which also comes in the notice; all of it until two days after the appointment. If you move or cancel that appointment in the app, the server is updated or deletes it.
 
 **Blocks:** if you block someone, the server keeps a coded copy of their WhatsApp number, for your business only.
 
-The server belongs to EgeaINC. This data is used only for bookings: I do not sell it or share it. If you turn online bookings off, the server deletes your page, the pending bookings and everything above; if you do not use it for 60 days, it is deleted on its own.
+**Backups:** every night I keep, on a computer of mine, an encrypted copy of what the server holds, to be able to recover it if something fails. It does not include the name or the WhatsApp number of whoever books (the one of someone you blocked goes only in its coded form), nor the reason for a cancellation. It is deleted after 30 days; that computer's own backup keeps it for up to five more months.
+
+The server belongs to EgeaINC. This data is used only for bookings: I do not sell it or share it. If you turn online bookings off, the server deletes your page, the pending bookings and everything above; if you do not use it for 60 days, it is deleted on its own. It leaves the backups as each one expires.
 
 ## Advertising
 
@@ -83,7 +86,7 @@ When you dictate an appointment, the app uses your device's speech recognition s
 | **Contacts** | Optional. To import contacts from your phone's address book and, before opening WhatsApp, to check whether a client's number has WhatsApp. They never leave your phone |
 | **Microphone** | Optional. For voice appointment input |
 | **Notifications and alarms** | Optional. For appointment reminders and, with online bookings, the notice of each new booking |
-| **Biometric** | Optional. To lock the app with fingerprint or face recognition |
+| **Biometric** | Optional, to lock the app. It is also asked for (or your phone's PIN) to change how you get paid and to export or restore a backup. Your phone checks it: the app never sees your fingerprint or your face |
 | **Internet** | For purchases through Google Play, to send me ideas or problems, for online bookings and, in the free version, for loading ads |
 | **Advertising ID** | Used by Google AdMob to show ads in the free version |
 
@@ -138,7 +141,7 @@ Or contact the developer:
 
 # Política de privacidad — BarberBook
 
-**Última actualización:** 16 de diciembre de 2026
+**Última actualización:** 31 de diciembre de 2026
 
 **Desarrollador:** Gabriel Egea — EgeaINC
 
@@ -163,20 +166,23 @@ Si activás Más › Reservas online, BarberBook publica en egeainc.app una pág
 
 **Lo que tu teléfono publica en el servidor:**
 - el nombre de tu negocio y, si los cargaste, tu WhatsApp, tu país y tu logo;
-- los servicios que elegís ofrecer (nombre, duración y, si querés, el precio) y los nombres de los profesionales;
+- los servicios que elegís ofrecer (nombre, duración, el grupo en que los pusiste y, si querés, el precio) y los nombres de los profesionales;
 - los horarios libres de los próximos días. **No se publican tus turnos ni los datos de tus clientes**;
+- si pedís el pago al reservar, cuánto se paga por cada servicio y cómo te pagan: lo que escribiste (tu alias y a nombre de quién está la cuenta, por ejemplo) y el código de tu QR para cobrar, con el nombre y la clave que trae. Lo primero se ve en tu página; lo segundo, sólo después de reservar. La captura de donde la app lee el QR no sale de tu teléfono. La plata va directo a vos: no pasa por la app ni por el servidor;
 - si elegís «Sólo mis clientes», una copia codificada de cada enlace personal, nunca el enlace ni el nombre;
 - el sonido elegido para el aviso y un identificador de tu teléfono para los avisos, para poder avisarte de cada reserva.
 
 **Lo que manda un cliente al reservar:** su nombre y su WhatsApp, el servicio, el profesional, el día y la hora. El servidor lo guarda hasta que tu teléfono lo recibe, y en ese momento lo borra; si tu teléfono no lo recibe, lo borra dos días después del día del turno. Para frenar abusos, la página comprueba que no reserva un robot, y se guarda por poco tiempo un dato de la conexión, para limitar los pedidos repetidos.
 
-**El aviso a tu teléfono** pasa por un servicio de avisos, y lleva lo mismo que ves en él: el nombre, el servicio, el día y la hora, el profesional y el WhatsApp de quien reservó. Así te enterás aunque la app esté cerrada.
+**El aviso a tu teléfono** pasa por un servicio de avisos, y lleva lo mismo que ves en él: el nombre, el servicio, el día y la hora, el profesional, el WhatsApp de quien reservó y, si pedís el pago al reservar, cuánto tenía que pagar. Así te enterás aunque la app esté cerrada.
 
-**El código de cada reserva** sirve para que quien reservó la vea o la cancele desde su enlace. El servidor guarda sólo una copia codificada del código, con el servicio, el profesional, el día, la hora y si está confirmada o cancelada (sin el nombre ni el WhatsApp) y, si quien cancela escribe uno, el motivo, que también llega en el aviso; todo hasta dos días después del turno. Si movés o cancelás ese turno en la app, el servidor se actualiza o lo borra.
+**El código de cada reserva** sirve para que quien reservó la vea o la cancele desde su enlace. El servidor guarda sólo una copia codificada del código, con el servicio, el profesional, el día, la hora, cuánto había que pagar y si está confirmada o cancelada (sin el nombre ni el WhatsApp) y, si quien cancela escribe uno, el motivo, que también llega en el aviso; todo hasta dos días después del turno. Si movés o cancelás ese turno en la app, el servidor se actualiza o lo borra.
 
 **Bloqueos:** si bloqueás a alguien, el servidor guarda una copia codificada de su WhatsApp, sólo para tu negocio.
 
-El servidor es de EgeaINC. Estos datos se usan sólo para las reservas: no los vendo ni los comparto. Si apagás las reservas online, el servidor borra tu página, las reservas pendientes y todo lo anterior; si no la usás durante 60 días, se borra sola.
+**Copias de seguridad:** todas las noches guardo en un equipo mío una copia cifrada de lo que tiene el servidor, para poder recuperarlo si algo falla. No lleva el nombre ni el WhatsApp de quienes reservan (el de quien bloqueaste va sólo codificado), ni el motivo de una cancelación. Se borra a los 30 días; el respaldo de ese equipo la conserva hasta cinco meses más.
+
+El servidor es de EgeaINC. Estos datos se usan sólo para las reservas: no los vendo ni los comparto. Si apagás las reservas online, el servidor borra tu página, las reservas pendientes y todo lo anterior; si no la usás durante 60 días, se borra sola. De las copias de seguridad se va cuando vence cada una.
 
 ## Publicidad
 
@@ -221,7 +227,7 @@ Cuando dictás un turno, la app usa el servicio de reconocimiento de voz de tu t
 | **Contactos** | Opcional. Para importar contactos del teléfono y, antes de abrir WhatsApp, ver si el número del cliente tiene WhatsApp. No salen del teléfono |
 | **Micrófono** | Opcional. Para cargar turnos por voz |
 | **Notificaciones y alarmas** | Opcional. Para los recordatorios de turnos y, con las reservas online, el aviso de cada reserva nueva |
-| **Biometría** | Opcional. Para bloquear la app con huella o rostro |
+| **Biometría** | Opcional, para bloquear la app. También se pide (o el PIN del teléfono) para cambiar cómo te pagan y para sacar o restaurar una copia. La comprueba el teléfono: la app no ve tu huella ni tu rostro |
 | **Internet** | Para las compras por Google Play, para mandarme ideas o problemas, para las reservas online y, en la versión gratis, para cargar los anuncios |
 | **Identificador de publicidad** | Lo usa Google AdMob para mostrar anuncios en la versión gratis |
 
