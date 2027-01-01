@@ -1,5 +1,15 @@
 # Novedades de BarberBook
 
+## 0.23.0 — enero 2027
+**¿Quién hace rato no viene?**
+
+- Hace rato no vienen: la app te muestra a quién escribirle por WhatsApp para que vuelva, según cada cuánto viene cada cliente o a todos a los días que elijas (PRO). En Más.
+- Pago al reservar: tu página le muestra a quien reserva cuánto pagar y tu alias o tu QR para cobrar, y vos confirmás cuando te llega (PRO). En Más › Reservas online.
+- Servicios por grupos: separalos en Cortes, Barba o los que quieras, cada uno con su color, en la app y en tu página de reservas. En Servicios.
+- Días cerrados: marcá un feriado o tus vacaciones y esos días no se ofrecen horarios, tampoco en tu página de reservas. En Más › Horario de atención.
+- Formato de hora: 24 horas o AM y PM, como prefieras, en la agenda, los mensajes de WhatsApp y tu página de reservas. En Más › Ajustes.
+- Letra grande: si la usás en tu teléfono, ahora las pantallas se leen enteras.
+
 ## 0.22.0 — diciembre 2026
 **Tu Caja y tu Stock**
 
