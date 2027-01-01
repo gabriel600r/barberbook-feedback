@@ -1,5 +1,15 @@
 # What's new in BarberBook
 
+## 0.23.0 — January 2027
+**Who hasn't been in a while?**
+
+- Haven't been in a while: the app shows you who to write to on WhatsApp so they come back, by how often each client comes, or everyone after the days you choose (PRO). In More.
+- Payment when booking: your page shows whoever books how much to pay and your payment details or QR code, and you confirm once you get it (PRO). In More › Online booking.
+- Services by group: sort them into Haircuts, Beard or any you like, each with its own color, in the app and on your booking page. In Services.
+- Closed days: mark a holiday or your vacation and no times are offered on those days, not even on your booking page. In More › Opening hours.
+- Time format: 24 hours or AM and PM, as you prefer, in your calendar, your WhatsApp messages and your booking page. In More › Settings.
+- Large text: if you use it on your phone, the screens now read in full.
+
 ## 0.22.0 — December 2026
 **Your Cash and Stock**
 
