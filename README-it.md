@@ -21,7 +21,11 @@ Pensata per barbieri e parrucchieri che vogliono organizzarsi senza complicazion
 
 ## 📅 AGENDA INTELLIGENTE
 
-Visualizza tutti gli appuntamenti del giorno in un colpo d'occhio. Scorri per cambiare giorno, tocca per i dettagli, riprogramma o cancella individualmente o in blocco. Aggiungi più servizi allo stesso appuntamento: durata e prezzo si sommano da soli.
+Visualizza tutti gli appuntamenti del giorno in un colpo d'occhio, e anche la settimana e il mese. Scorri per cambiare giorno, tocca per i dettagli, riprogramma o cancella individualmente o in blocco. Aggiungi più servizi allo stesso appuntamento: durata e prezzo si sommano da soli.
+
+## 🌐 PRENOTAZIONI ONLINE (PRO)
+
+La tua pagina, con il tuo logo: i tuoi clienti scelgono servizio, giorno e orario, e tu confermi con un tocco. Se vuoi, chiedi il pagamento alla prenotazione.
 
 ## 💻 ANCHE SUL TUO COMPUTER
 
@@ -45,23 +49,27 @@ Ogni sera ricevi una notifica con gli appuntamenti del giorno dopo per poterti p
 
 ## 👥 SCHEDA CLIENTI
 
-Ogni cliente ha il suo storico visite, note interne e classificazione (VIP, affidabile, problematico). Importa contatti dal telefono con un tocco.
+Ogni cliente ha la sua foto, il suo storico visite, note interne e classificazione (VIP, affidabile, problematico). Importa contatti dal telefono con un tocco.
+
+## 💰 CASSA E SPESE
+
+Quanto è entrato, quanto hai speso e quanto è rimasto, per settimana, mese o anno. Quanto in contanti, con bonifico o con carta, e chi ti deve.
+
+## 📦 MAGAZZINO E PRODOTTI
+
+Le tue forniture e ciò che vendi, con un avviso sul telefono quando qualcosa sta finendo.
+
+## 🎁 CARTA FEDELTÀ
+
+Un premio ogni tot presenze: scegli quante e quale, e l'app tiene il conto di ogni cliente.
 
 ## 📊 METRICHE DEL TUO BUSINESS
 
 Grafici di guadagni, servizi più richiesti, migliori clienti e confronto con periodi precedenti. Filtra per settimana, mese, trimestre o anno.
 
-## 💵 CASSA
-
-Quello che è entrato, quello che hai speso e quello che è rimasto, per settimana, mese o anno. Annota le spese (affitto, forniture, bollette), guarda i movimenti e, con PRO, chiudi la cassa del giorno e calcola la provvigione di ogni barbiere.
-
-## 📦 MAGAZZINO
-
-Le tue forniture e i tuoi prodotti, quanti ce ne sono e un avviso sul telefono quando qualcosa sta finendo. Con PRO, ogni servizio scala da solo quello che consuma.
-
 ## 🔒 I TUOI DATI NEL TUO TELEFONO
 
-La tua agenda resta solo nel telefono, senza registrazione, e non viene mai condivisa con nessuno. Se attivi le prenotazioni online, vengono pubblicati solo i tuoi servizi e i tuoi orari liberi.
+La tua agenda resta solo nel telefono, senza registrazione, e non viene mai condivisa con nessuno. Se attivi le prenotazioni online, vengono pubblicati solo i tuoi servizi, i tuoi orari liberi e, se chiedi il pagamento alla prenotazione, quanto e come pagare.
 
 ## 🇮🇹 DISPONIBILE IN ITALIANO
 
@@ -75,12 +83,22 @@ BarberBook è completamente in italiano — interfaccia, notifiche, promemoria e
 - Link e QR per ricevere richieste su WhatsApp, e orari liberi pronti da inviare
 - La tua agenda sul computer: giorno e settimana, dal tuo Wi-Fi
 - Scheda clienti con storico e classificazione
+- Cassa, spese, magazzino e carta fedeltà
 - Metriche di guadagni e servizi
 - Avviso notturno del giorno successivo
 
 ## ⭐ BARBERBOOK PRO
 
-Senza pubblicità. Clienti, servizi e barbieri del team senza limite, più il backup per portare tutto su un altro telefono. Dal computer puoi anche prenotare, spostare e completare appuntamenti. 7 giorni gratis; annulli quando vuoi da Google Play.
+- Senza pubblicità, e clienti, servizi e barbieri senza limite
+- Prenotazioni online e pagamento alla prenotazione
+- Pacchetti pagati in anticipo: l'agenda ti dice quanti ne restano a ogni cliente
+- Provvigioni di ogni barbiere e chiusura della cassa del giorno
+- "Non vengono da un po'": chi è in ritardo, per scrivergli su WhatsApp
+- Forniture che si scalano da sole a ogni servizio
+- Backup per portare tutto su un altro telefono
+- Dal computer puoi anche prenotare, spostare e completare appuntamenti
+
+7 giorni gratis; annulli quando vuoi da Google Play.
 
 Sviluppato da EgeaINC — Gabriel Egea.
 
