@@ -21,7 +21,11 @@ Feita para barbeiros e cabeleireiros que querem se organizar sem complicações.
 
 ## 📅 AGENDA INTELIGENTE
 
-Veja todos os horários do dia de uma vez. Deslize para mudar de dia, toque para ver os detalhes, reagende ou cancele horários individualmente ou em lote. Inclua vários serviços no mesmo agendamento: o tempo e o preço se somam sozinhos.
+Veja todos os horários do dia de uma vez, e também a semana e o mês. Deslize para mudar de dia, toque para ver os detalhes, reagende ou cancele horários individualmente ou em lote. Inclua vários serviços no mesmo agendamento: o tempo e o preço se somam sozinhos.
+
+## 🌐 RESERVAS ONLINE (PRO)
+
+A sua própria página, com o seu logo: os seus clientes escolhem serviço, dia e horário, e você confirma com um toque. Se quiser, peça o pagamento ao reservar.
 
 ## 💻 TAMBÉM NO SEU COMPUTADOR
 
@@ -45,23 +49,27 @@ Toda noite você recebe uma notificação com os horários do dia seguinte para 
 
 ## 👥 FICHA DE CLIENTES
 
-Cada cliente tem seu histórico de visitas, notas internas e classificação (VIP, confiável, problemático). Importe contatos do telefone com um toque.
+Cada cliente tem sua foto, seu histórico de visitas, notas internas e classificação (VIP, confiável, problemático). Importe contatos do telefone com um toque.
+
+## 💰 CAIXA E GASTOS
+
+O que entrou, o que você gastou e o que sobrou, por semana, mês ou ano. Quanto foi pago em dinheiro, transferência ou cartão, e quem te deve.
+
+## 📦 ESTOQUE E PRODUTOS
+
+Seus insumos e o que você vende, com um aviso no celular quando algo estiver acabando.
+
+## 🎁 CARTÃO FIDELIDADE
+
+Um prêmio a cada tantas visitas: você escolhe quantas e qual, e o app faz a conta de cada cliente.
 
 ## 📊 MÉTRICAS DO SEU NEGÓCIO
 
 Gráficos de receita, serviços mais pedidos, melhores clientes e comparação com períodos anteriores. Filtre por semana, mês, trimestre ou ano.
 
-## 💵 CAIXA
-
-O que entrou, o que você gastou e o que sobrou, por semana, mês ou ano. Anote as despesas (aluguel, insumos, contas), veja as movimentações e, com o PRO, feche o caixa do dia e calcule a comissão de cada barbeiro.
-
-## 📦 ESTOQUE
-
-Seus insumos e produtos, quanto tem de cada um e um aviso no celular quando algo estiver acabando. Com o PRO, cada serviço desconta sozinho o que gasta.
-
 ## 🔒 SEUS DADOS NO SEU TELEFONE
 
-Sua agenda fica só no seu telefone, sem cadastro, e nunca é compartilhada com ninguém. Se você ativar as reservas online, só os seus serviços e os seus horários livres são publicados.
+Sua agenda fica só no seu telefone, sem cadastro, e nunca é compartilhada com ninguém. Se você ativar as reservas online, só são publicados os seus serviços, os seus horários livres e, se você pedir o pagamento ao reservar, quanto e como pagar.
 
 ## GRATUITO — COM ANÚNCIOS
 
@@ -71,12 +79,22 @@ Sua agenda fica só no seu telefone, sem cadastro, e nunca é compartilhada com 
 - Link e QR code para receber pedidos pelo WhatsApp, e horários livres prontos para enviar
 - A sua agenda no computador: dia e semana, pelo seu Wi-Fi
 - Ficha de clientes com histórico e classificação
+- Caixa, gastos, estoque e cartão fidelidade
 - Métricas de receita e serviços
 - Aviso noturno do dia seguinte
 
 ## ⭐ BARBERBOOK PRO
 
-Sem anúncios. Clientes, serviços e barbeiros da equipe sem limite, além de backup para levar tudo para outro celular. Pelo computador você também agenda, move e conclui agendamentos. 7 dias grátis; cancele quando quiser no Google Play.
+- Sem anúncios, e clientes, serviços e barbeiros sem limite
+- Reservas online e pagamento ao reservar
+- Pacotes pagos adiantado: a agenda mostra quantos cada cliente ainda tem
+- Comissões de cada barbeiro e fechamento do caixa do dia
+- "Faz tempo que não vêm": quem atrasou, para você escrever pelo WhatsApp
+- Insumos que se descontam sozinhos a cada serviço
+- Backup para levar tudo para outro celular
+- Pelo computador você também agenda, move e conclui agendamentos
+
+7 dias grátis; cancele quando quiser no Google Play.
 
 Desenvolvido por EgeaINC — Gabriel Egea.
 
