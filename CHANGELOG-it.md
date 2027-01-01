@@ -1,5 +1,15 @@
 # Novità di BarberBook
 
+## 0.23.0 — gennaio 2027
+**Chi non viene da un po'?**
+
+- Non vengono da un po': l'app ti mostra a chi scrivere su WhatsApp perché torni, in base a ogni quanto viene ogni cliente o a tutti dopo i giorni che scegli (PRO). In Altro.
+- Pagamento alla prenotazione: la tua pagina mostra a chi prenota quanto pagare e i tuoi dati o il tuo QR per incassare, e tu confermi quando ricevi i soldi (PRO). In Altro › Prenotazioni online.
+- Servizi per gruppi: dividili in Tagli, Barba o come preferisci, ognuno con il suo colore, nell'app e nella tua pagina di prenotazione. In Servizi.
+- Giorni di chiusura: segna una festività o le tue ferie e in quei giorni non vengono offerti orari, nemmeno sulla tua pagina di prenotazione. In Altro › Orario di apertura.
+- Formato dell’ora: 24 ore o AM e PM, come preferisci, nell'agenda, nei messaggi WhatsApp e nella tua pagina di prenotazione. In Altro › Impostazioni.
+- Testo grande: se lo usi sul telefono, ora le schermate si leggono per intero.
+
 ## 0.22.0 — dicembre 2026
 **La tua Cassa e il tuo Magazzino**
 
