@@ -21,7 +21,11 @@ Built for barbers and hairdressers who want to stay organized without the hassle
 
 ## 📅 SMART SCHEDULING
 
-See all your appointments at a glance. Swipe to change days, tap for details, reschedule or cancel individually or in bulk. Add several services to one appointment: time and price add up on their own.
+See all your appointments at a glance, by day, week or month. Swipe to change days, tap for details, reschedule or cancel individually or in bulk. Add several services to one appointment: time and price add up on their own.
+
+## 🌐 ONLINE BOOKING (PRO)
+
+Your own page, with your logo: your clients choose the service, day and time, and you confirm in one tap. If you like, ask for payment when booking.
 
 ## 💻 ON YOUR COMPUTER TOO
 
@@ -45,23 +49,27 @@ Every night you receive a notification with tomorrow's appointments so you can p
 
 ## 👥 CLIENT PROFILES
 
-Each client has their visit history, internal notes, and rating (VIP, reliable, problematic). Import contacts from your phone in one tap.
+Each client has their photo, visit history, internal notes, and rating (VIP, reliable, problematic). Import contacts from your phone in one tap.
+
+## 💰 CASH AND EXPENSES
+
+What came in, what you spent and what was left, by week, month or year. How much was paid in cash, by transfer or by card, and who owes you.
+
+## 📦 STOCK AND PRODUCTS
+
+Your supplies and what you sell, with a notice on your phone when something is running out.
+
+## 🎁 LOYALTY CARD
+
+A reward every so many visits: you choose how many and which, and the app keeps count for each client.
 
 ## 📊 BUSINESS METRICS
 
 Revenue charts, most requested services, top clients, and comparison with previous periods. Filter by week, month, quarter, or year.
 
-## 💵 CASH
-
-What came in, what you spent and what was left, by week, month or year. Note your expenses (rent, supplies, bills), see every movement and, with PRO, close the day's cash and work out each barber's commission.
-
-## 📦 STOCK
-
-Your supplies and products, how many of each, and a notice on your phone when something is running out. With PRO, each service takes what it uses by itself.
-
 ## 🔒 YOUR DATA ON YOUR PHONE
 
-Your agenda is stored only on your phone, with no sign-up, and is never shared with anyone. If you turn on online booking, only your services and your free times are published.
+Your agenda is stored only on your phone, with no sign-up, and is never shared with anyone. If you turn on online booking, only your services, your free times and, if you ask for payment when booking, how much and how to pay are published.
 
 ## FREE — WITH ADS
 
@@ -71,12 +79,22 @@ Your agenda is stored only on your phone, with no sign-up, and is never shared w
 - Link and QR code for booking requests on WhatsApp, and free times ready to send
 - Your agenda on your computer: day and week, over your Wi-Fi
 - Client profiles with history and rating
+- Cash, expenses, stock and loyalty card
 - Revenue & service metrics
 - Next-day appointment alert
 
 ## ⭐ BARBERBOOK PRO
 
-No ads. Unlimited clients, services and barbers on your team, plus a backup you can carry to another phone. From your computer you also book, move and complete appointments. 7 days free; cancel anytime from Google Play.
+- No ads, and unlimited clients, services and barbers
+- Online booking and payment when booking
+- Prepaid packages: the agenda tells you how many each client has left
+- Commissions for each barber, and closing the day's cash
+- "Haven't been in a while": who is late, so you can write to them on WhatsApp
+- Supplies that come off by themselves with each service
+- Backup to carry everything to another phone
+- From your computer you also book, move and complete appointments
+
+7 days free; cancel anytime from Google Play.
 
 Developed by EgeaINC — Gabriel Egea.
 
